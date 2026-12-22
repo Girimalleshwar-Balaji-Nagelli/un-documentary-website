@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme{--color-navy:#050B16;--color-deep:#0A1930;--color-steel:#142B45;--color-gold:#C9A45C;--color-bright:#E7C77B;--color-ink:#F4F1E9;--color-mute:#A8B1BF;--color-warn:#8D2028;--font-serif:"Cormorant Garamond",Georgia,serif}
+html{scroll-behavior:smooth}body{background:#050B16;color:#F4F1E9;font-family:Inter,system-ui,sans-serif;line-height:1.65}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
